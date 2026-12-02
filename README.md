@@ -27,3 +27,6 @@ For full local server emulation, install Node.js 22+, run `npm install` and `npx
 ## Tests
 
 `npm test` covers URL scoring/redaction, metadata signals, deterministic PDF generation, hash tampering and correlation. The hosted backend and model inference require a live deployment and model download, respectively.
+
+### v1.1
+Single-thread WASM, lightweight distilled classifier with fallback, explicit inconclusive verdict, registry read-back verification including legacy void return, and clearly marked local PDF fallback. Scores remain uncalibrated and model accuracy has not been independently benchmarked.
